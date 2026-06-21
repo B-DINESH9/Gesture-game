@@ -29,7 +29,7 @@ export class HandTrackingManager {
       const HandsClass = (window as any).Hands;
       if (HandsClass) {
         this.hands = new HandsClass({
-          locateFile: (file: string) => `/hands/${file}`
+          locateFile: (file: string) => `${import.meta.env.BASE_URL}hands/${file}`
         });
         
         this.hands.setOptions({
