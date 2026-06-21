@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gesture Rush</title>
+    <!-- MediaPipe dependencies loaded locally to prevent CDN 404 issues -->
+    <script src="/camera_utils/camera_utils.js"></script>
+    <script src="/hands/hands.js"></script>
+  </head>
+  <body>
+    <!-- Webcam feed, styled in CSS to sit behind the canvas and act as a mirror -->
+    <video class="input_video" autoplay playsinline></video>
+    
+    <div id="app">
+      <canvas id="gameCanvas"></canvas>
+      
+      <div id="ui-layer">
+        <div id="loading-screen" class="screen active">
+          <h1>Initializing Neural Link...</h1>
+          <p>Please grant webcam permissions and wait for the model to load.</p>
+          <div class="loader"></div>
+          <button id="mouse-control-btn" style="margin-top: 2rem; padding: 0.8rem 2rem; font-size: 1.2rem;">USE MOUSE CONTROL</button>
+        </div>
+
+        <div id="start-screen" class="screen">
+          <h1>GESTURE <span class="highlight">RUSH</span></h1>
+          <p>Index Finger / Mouse: Move Orb<br>Open Palm / Click / Spacebar: Energy Shield<br>Closed Fist / F Key: Pause Game</p>
+          <button id="start-btn">INITIALIZE</button>
+        </div>
+
+        <div id="hud" class="screen hidden">
+          <div class="hud-top">
+            <div class="score-display">SCORE: <span id="score-val">0</span></div>
+            <div class="active-gesture">Gesture: <span id="gesture-val">None</span></div>
+          </div>
+          <div class="energy-bar-container">
+            <div class="energy-label">ENERGY LEVELS</div>
+            <div id="energy-fill" class="energy-fill"></div>
+          </div>
+        </div>
+
+        <div id="game-over-screen" class="screen hidden">
+          <h1>SYSTEM FAILURE</h1>
+          <p>Final Score: <span id="final-score-val">0</span></p>
+          <button id="restart-btn">REBOOT</button>
+        </div>
+      </div>
+    </div>
+    
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
