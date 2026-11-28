@@ -4,7 +4,7 @@ A futuristic **hand-tracking arcade game** where you dodge incoming anomalies us
 
 > **[▶️ Play Now – Live Demo](https://b-dinesh9.github.io/Gesture-game/)**
 
-![Gesture Rush](https://img.shields.io/badge/Status-Live-brightgreen) ![TypeScript](https://img.shields.io/badge/TypeScript-6.0-blue) ![Three.js](https://img.shields.io/badge/Three.js-0.160-orange) ![License](https://img.shields.io/badge/License-MIT-yellow)
+![Gesture Rush](https://img.shields.io/badge/Status-Live-brightgreen) ![TypeScript](https://img.shields.io/badge/TypeScript-6.0-blue) ![Three.js](https://img.shields.io/badge/Three.js-0.160-orange)
 
 ---
 
@@ -176,12 +176,6 @@ Contributions are welcome! Feel free to:
 3. Commit your changes (`git commit -m 'Add amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
