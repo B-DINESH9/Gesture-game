@@ -1,0 +1,21 @@
+# Gesture Rush – Dependencies
+# This is a browser-based game built with Node.js / npm (not Python).
+# Use `npm install` to install all dependencies.
+#
+# Runtime Dependencies
+# --------------------
+# three              ^0.160.0    – 3D WebGL rendering engine
+# @mediapipe/hands   ^0.4.x      – Real-time hand landmark detection
+# @mediapipe/camera_utils ^0.3.x – Webcam capture utility for MediaPipe
+#
+# Dev Dependencies
+# ----------------
+# vite               ^8.0.12     – Lightning-fast dev server & bundler
+# typescript         ~6.0.2      – TypeScript compiler
+# @types/three       ^0.160.0    – Type definitions for Three.js
+#
+# System Requirements
+# -------------------
+# Node.js >= 18
+# npm >= 9
+# A modern browser with WebGL & WebRTC (camera) support
